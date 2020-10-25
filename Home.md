@@ -15,6 +15,7 @@ Here's a list of extra things added by me:
 
 **NOTE**: You can add multiple roles to be used.
 
-3. Added Functions
-* GetTok, Numtok
+3. `function`
+* GetTok
+* Numtok
 * EchoMessage(message)
