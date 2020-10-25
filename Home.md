@@ -16,6 +16,6 @@ Here's a list of extra things added by me:
 **NOTE**: You can add multiple roles to be used.
 
 3. `function`
-* GetTok
+* [GetTok](https://github.com/Anish87/discord-squirrel/wiki/GetTok)
 * Numtok
 * EchoMessage(message)
