@@ -18,4 +18,4 @@ Here's a list of extra things added by me:
 3. `function`
 * [GetTok](https://github.com/Anish87/discord-squirrel/wiki/GetTok)
 * [NumTok](https://github.com/Anish87/discord-squirrel/wiki/NumTok)
-* [EchoMessage(message)](https://github.com/Anish87/sicord-squirrel/wiki/EchoMessage)
+* [EchoMessage](https://github.com/Anish87/discord-squirrel/wiki/EchoMessage)
