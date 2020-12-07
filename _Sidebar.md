@@ -1,3 +1,3 @@
 Controls.read()
 * Abc
-> efg
+* * Efg
